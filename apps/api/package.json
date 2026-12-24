@@ -12,6 +12,6 @@
     "test": "node --test"
   },
   "dependencies": {
-    "fastify": "^5.12.8"
+    "fastify": "^5.12.10"
   }
 }
